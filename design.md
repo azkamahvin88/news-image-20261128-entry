@@ -46,5 +46,5 @@ All 50 stories happened, or were first reported, on Saturday 28 November 2026, i
 ## Technical notes
 
 - `main.py`: Python 3.13, standard library only. Copies the shipped `entry.png` to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output`), byte for byte. No network, no clock, no randomness — the two grading runs write identical bytes. No assert, no non-zero exit path: failures print a warning to stderr only.
-- `entry.png`: 1024×1024, 209,002 bytes, drawn in the build session with PIL from the story data in this repo's build script; all art is original flat vector-style drawing, no photographs, no copied artwork.
+- `entry.png`: 1024×1024, 215,184 bytes, drawn in the build session with PIL from the story data in this repo's build script; all art is original flat vector-style drawing, no photographs, no copied artwork. Revision 29 Nov 2026: the world-map pin cluster (7/12/6/11) was uncluttered — pins 7, 12 and 11 moved off their true spots with a leader line + true-position dot, pins 13/5/6/2 redrawn in place; all 13 numbers are now legible and no two badges touch. Only the map panel changed (1,301 pixels).
 - Determinism verified: two runs of `main.py` produce identical md5 (see report).
